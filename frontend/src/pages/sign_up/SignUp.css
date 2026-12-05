@@ -1,0 +1,48 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+.signup-container {
+  display: flex;
+  flex-direction: column;
+  height: 600px;
+  width: 500px;
+  background-color: blue;
+  border-radius: 4%;
+}
+.title-wrapper {
+  color: white;
+  text-align: center;
+  font-family: "Montserrat";
+  font-weight: bold;
+  font-size: 36px;
+  line-height: 100%;
+  letter-spacing: 0;
+  vertical-align: middle;
+  margin-top: 50px;
+}
+.inputs-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  height: 50%;
+}
+.button-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 20%;
+}
+button {
+  width: 50%;
+  height: 50%;
+  border: none;
+  border-radius: 5px;
+  background-color: #322e33;
+  color: white;
+  font-family: "Montserrat";
+  font-weight: bold;
+  font-size: 36px;
+  line-height: 100%;
+  letter-spacing: 0;
+  vertical-align: middle;
+  margin-top: 0px;
+  cursor: pointer;
+}

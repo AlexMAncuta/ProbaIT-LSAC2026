@@ -1,0 +1,26 @@
+.testoasa {
+  position: fixed;
+  width: 320px;
+  height: 320px;
+  margin-left: 7%;
+  top: 20%;
+  z-index: 1;
+}
+
+.trepied {
+  position: fixed;
+  top: 25%;
+  right: 3%;
+  width: 450px;
+  height: auto;
+  z-index: 1;
+}
+.oameni {
+  position: fixed; /* lipită de ecran, nu de pagină */
+  left: 0;
+  bottom: 0; /* fără margin-left, fără bottom pozitiv */
+  width: 70vw; /* mare, și se scalează cu fereastra */
+  height: auto; /* nu o deforma cu o înălțime fixă */
+  z-index: 1;
+  pointer-events: none;
+}

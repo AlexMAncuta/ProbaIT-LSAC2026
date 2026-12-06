@@ -1,0 +1,49 @@
+.navBar-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 24px;
+  border: none;
+  height: 60px;
+  width: auto;
+  margin: 0%;
+  padding: 3px;
+  border-radius: 0 0 16px 16px;
+  background-color: #2b4ed6;
+}
+.navBar-container p {
+  color: white;
+  font-family: "Montserrat", sans-serif;
+  margin-left: 10px;
+  font-weight: bold;
+  letter-spacing: 0;
+  vertical-align: middle;
+  font-size: 20px;
+}
+
+.navBar-container img {
+  display: flex;
+  justify-content: space-around;
+  flex-direction: row;
+  border: none;
+  height: 41px;
+  width: 43px;
+  flex-shrink: 0;
+}
+.leftside {
+  display: flex; /* linkurile pe același rând */
+  align-items: center;
+  gap: 24px; /* spațiul dintre Search, Login, Register */
+  margin-left: auto; /* împinge tot grupul în dreapta */
+  padding: 30px;
+}
+.leftside a {
+  color: white;
+  font-family: "Montserrat", sans-serif;
+  margin-left: 10px;
+  font-weight: normal;
+  letter-spacing: 0;
+  vertical-align: middle;
+  font-size: 15px;
+  text-decoration: none;
+}

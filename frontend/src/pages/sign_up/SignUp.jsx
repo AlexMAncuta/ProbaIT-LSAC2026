@@ -9,6 +9,9 @@ import { useState } from "react";
 export default function SignUpPage() {
   const [rememberName, setRememberName] = useState();
   const [rememberPhone, setRememberPhone] = useState();
+  const [rememberEmail, setRememberEmail] = useState();
+  const [rememberPassword, setRememberPassword] = useState();
+
   return (
     <div className="signup-container">
       <div className="title-wrapper">
@@ -16,23 +19,40 @@ export default function SignUpPage() {
       </div>
       <div className="inputs-wrapper">
         <InputObraznic
-          text={"full name"}
+          text={"Full name"}
           image={nameImage}
           setThing={setRememberName}
         />
         <InputObraznic
-          text={"phone number"}
+          text={"Phone number"}
           image={phoneImage}
           setThing={setRememberPhone}
         />
-        <InputObraznic text={"email"} image={mailImage} />
-        <InputObraznic text={"password"} image={lockImage} />
-        <InputObraznic text={"confirm password"} image={lockImage} />
+        <InputObraznic
+          text={"Email"}
+          image={mailImage}
+          setThing={setRememberEmail}
+        />
+        <InputObraznic text={"Password"} image={lockImage} type="password" />
+        <InputObraznic
+          text={"Confirm password"}
+          image={lockImage}
+          setThing={setRememberPassword}
+          type="password"
+        />
       </div>
       <div className="button-wrapper">
         <button
           onClick={() => {
-            console.log(rememberName, ">>>>", rememberPhone);
+            console.log(
+              rememberName,
+              ">>>>",
+              rememberPhone,
+              ">>>>",
+              rememberEmail,
+              ">>>>",
+              rememberPassword,
+            );
           }}
         >
           Sign Up

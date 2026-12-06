@@ -1,18 +1,32 @@
 .input-wrapper {
-  height: 50px;
-  width: 100%;
   display: flex;
-  justify-content: space-around;
-  border-bottom: 2px solid white;
-}
-input {
-  height: 30%;
-  width: 80%;
-  border: none;
-  background: none;
-  color: white;
+  align-items: center;
+  gap: 24px;
+  padding: 0 0 8px 0;
+  margin: 0 30px;
+  border-bottom: 1px solid white;
 }
 
-img {
-  height: 60%;
+.input-wrapper img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.input-wrapper input {
+  flex: 1;
+  height: 30px;
+  padding: 8px;
+  margin: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: white;
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+}
+
+.input-wrapper input::placeholder {
+  color: white;
 }

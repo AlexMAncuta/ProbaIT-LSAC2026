@@ -1,10 +1,10 @@
-import "./SignUp.css";
+import { useState } from "react";
 import InputObraznic from "./input/input.jsx";
 import nameImage from "../../assets/fullNameIcon.png";
 import phoneImage from "../../assets/phoneImage.png";
 import mailImage from "../../assets/mailImage.png";
 import lockImage from "../../assets/lockImage.png";
-import { useState } from "react";
+import "./SignUp.css";
 
 export default function SignUpPage() {
   const [rememberName, setRememberName] = useState();

@@ -1,9 +1,10 @@
-import "./App.css";
 import { Routes, Route } from "react-router-dom";
-import LogIn from "./pages/log_in/LogIn.jsx";
-import SignUpPage from "./pages/sign_up/SignUp.jsx";
+import "./App.css";
 import NavigationBar from "./Navbar/Navbar.jsx";
 import Layout from "./layout/layout.jsx";
+import SignUpPage from "./pages/sign_up/SignUp.jsx";
+import LogIn from "./pages/log_in/LogIn.jsx";
+import Forgot from "./pages/forgot_password/forgot.jsx";
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
         <Route path="/" element={<SignUpPage />} />
         <Route path="/signup" element={<SignUpPage />} />
         <Route path="/login" element={<LogIn />} />
+        <Route path="/forgot-password" element={<Forgot />} />
       </Routes>
     </div>
   );
